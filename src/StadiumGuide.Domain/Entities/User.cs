@@ -12,5 +12,7 @@ public class User: EntityBase
         FullName = fullname ;
         Email = email ;
     }
+    public List<Photo> Photos {get; set;}
+    public List<Review> Reviews {get; set;}
 
 }
